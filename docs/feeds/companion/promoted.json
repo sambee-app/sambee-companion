@@ -1,16 +1,16 @@
 {
   "channels": {
     "beta": {
-      "published_at": "2026-11-11T21:47:49Z",
-      "version": "2.1.4"
+      "published_at": "2026-12-06T18:39:13Z",
+      "version": "3.0.22"
     },
     "sambee": {
-      "published_at": "2026-11-11T21:47:49Z",
-      "version": "2.1.4"
+      "published_at": "2026-12-06T18:39:13Z",
+      "version": "3.0.22"
     },
     "stable": {
-      "published_at": "2026-11-11T21:47:49Z",
-      "version": "2.1.4"
+      "published_at": "2026-12-06T18:39:13Z",
+      "version": "3.0.22"
     },
     "test": {
       "published_at": "2026-12-06T18:39:13Z",
